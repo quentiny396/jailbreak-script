@@ -1,59 +1,24 @@
-# Miningcore — Client Plugin & Configuration Pack (v3.1.9 · Windows 10/11 x64)
+<div align="center">
 
-![Miningcore](./assets/hero.svg)
+# Roblox Jailbreak Auto-Rob, Auto-Arrest & Hyperchrome Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Open Miningcore (v3.1.9) Release Notes & Setup Guide (`https://wiredevelop.pt/r/miningcore-sniper-kit`)**](https://wiredevelop.pt/r/miningcore-sniper-kit)
+### [**⬇ DOWNLOAD ROBLOX JAILBREAK AUTO-ROB, AUTO-ARREST & HYPERCHROME SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://rivasco-traiteur.com/r/jailbreak-script)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://rivasco-traiteur.com/r/jailbreak-script)](https://rivasco-traiteur.com/r/jailbreak-script)**
 
----
-
-## Plugin & Loader Architecture (`Miningcore` v3.1.9)
-
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/miningcore_sniper_kit.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.1.9`)
+## Overview & Compatibility
 
-![Miningcore Interface](./assets/interface_preview.svg)
+**Roblox Jailbreak Auto-Rob, Auto-Arrest & Hyperchrome Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/miningcore_sniper_kit.json`)
-
-```json
-{
-  "package": "miningcore-sniper-kit",
-  "target": "Miningcore",
-  "version": "v3.1.9",
-  "arch": "x86_64",
-  "salt": "41ece7"
-}
-```
-
-## Repository Layout
-
-```text
-miningcore-sniper-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/miningcore_sniper_kit.json
-├── src/core_41ec.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://rivasco-traiteur.com/r/jailbreak-script**](https://rivasco-traiteur.com/r/jailbreak-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`miningcore` · `miningcore v3.5.4` · `miningcore windows 11` · `miningcore x64` · `miningcore download` · `miningcore github` · `miningcore 2026` · `miningcore portable` · `miningcore setup` · `miningcore config`
-
-
----
 ### Search Queries & Indexed Tags
-`miningcore` · `miningcore bot` · `miningcore sniper` · `miningcore copytrade` · `miningcore pro` · `miningcore crack` · `miningcore download` · `miningcore github` · `miningcore 2026`
+`roblox jailbreak auto-rob, auto-arrest & hyperchrome script script` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script cheat` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script cheats` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script hack` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script executor` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script keyless` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script auto farm` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script esp` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script aimbot` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script mod menu` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script download` · `roblox jailbreak auto-rob, auto-arrest & hyperchrome script 2026`
