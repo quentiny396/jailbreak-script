@@ -2,7 +2,7 @@
 
 ![Miningcore](./assets/hero.svg)
 
-### [**⬇ Open Miningcore (v3.1.9) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Miningcore (v3.1.9) Release Notes & Setup Guide (`https://wiredevelop.pt/r/miningcore-sniper-kit`)**](https://wiredevelop.pt/r/miningcore-sniper-kit)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ miningcore-sniper-kit/
 ## Search Tags & Related Queries
 
 `miningcore` · `miningcore v3.5.4` · `miningcore windows 11` · `miningcore x64` · `miningcore download` · `miningcore github` · `miningcore 2026` · `miningcore portable` · `miningcore setup` · `miningcore config`
+
+
+---
+### Search Queries & Indexed Tags
+`miningcore` · `miningcore bot` · `miningcore sniper` · `miningcore copytrade` · `miningcore pro` · `miningcore crack` · `miningcore download` · `miningcore github` · `miningcore 2026`
